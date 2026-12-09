@@ -1,32 +1,47 @@
+package Java_Day_05;
 
-//parent class
+// Parent class
 class Employee {
     String name;
     double salary;
 
-    
+    // Constructor
     Employee(String name, double salary) {
         this.name = name;
         this.salary = salary;
     }
+
+    // Display employee details
     void displayDetails() {
-        System.out.println("Name: " +name);
-        System.out.println("Salary: " +salary);
+        System.out.println("Name: " + name);
+        System.out.println("Salary: " + salary);
     }
 }
 
-//child class
+// Child class
 class Manager extends Employee {
     String department;
 
+    // Constructor
     Manager(String name, double salary, String department) {
-        super(name, salary); 
+        super(name, salary);
         this.department = department;
     }
+
+    // Method overriding
     @Override
     void displayDetails() {
         super.displayDetails();
         System.out.println("Department: " + department);
         System.out.println("Role: Manager");
+    }
+}
+
+// Main class for testing
+class EmployeeTest {
+    public static void main(String[] args) {
+        Manager manager = new Manager("Rahul", 50000, "IT");
+
+        manager.displayDetails();
     }
 }

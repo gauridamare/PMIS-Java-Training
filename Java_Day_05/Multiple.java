@@ -1,4 +1,4 @@
-
+package Java_Day_05;
 //Java doesnt supports multiple inheritance because on child class cannot inherits properties from more than 1 parent class
 //so we will acheive this using a interface keyword
 

@@ -1,4 +1,4 @@
-
+package Java_Day_05;
 class Animal{
     void eat(){
         System.out.println("The animal eats food");

@@ -1,3 +1,4 @@
+package Java_Day_05;
 
 class Employee{
     double Salary=30000;

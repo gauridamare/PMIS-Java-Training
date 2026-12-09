@@ -1,7 +1,6 @@
+package Java_Day_05;
+
 import java.io.*;
-
-
-
 
 class Result {
 

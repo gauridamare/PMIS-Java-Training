@@ -1,3 +1,4 @@
+package Java_Day_05;
 class Manager {
     private String name;
     private double salary;

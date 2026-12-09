@@ -1,4 +1,4 @@
-
+package Java_Day_05;
 class Shape{
     String color="Red";
 }

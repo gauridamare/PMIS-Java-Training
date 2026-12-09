@@ -1,4 +1,4 @@
-
+package Java_Day_05;
 //parent class
 class Device{
     void poweron(){
